@@ -2,6 +2,11 @@
 
 ## 🧩 Prodotti
 <!-- PRODOTTI:START -->
+- [ps_update_prezzi_bulk](https://github.com/dotmdotit/ps_update_prezzi_bulk) — Modulo PrestaShop per aumentare o diminuire in percentuale i prezzi dei prodotti di una o più categorie, in un colpo solo. Per esempio: categorie X e Z +5%, categoria S −10%. La variazione si applica al prezzo di vendita finale, IVA inclusa. Ogni operazione viene registrata e si può annullare con un rollback.
+- [wp_tickets](https://github.com/dotmdotit/wp_tickets) — Plugin WordPress che trasforma i prodotti WooCommerce in biglietti con QR code. Per ogni biglietto acquistato genera un PDF che parte allegato alla mail dell'ordine. All'ingresso gli addetti lo verificano dallo smartphone, con uno scanner che gira nel browser.
+- [ps_quoterequest](https://github.com/dotmdotit/ps_quoterequest) — Modulo PrestaShop che aggiunge al negozio un carrello dei preventivi: il cliente aggiunge i prodotti con il pulsante «Aggiungi al preventivo», li rivede in una pagina dedicata come in un normale carrello e invia la richiesta. I
+- [ps_gtagmanager](https://github.com/dotmdotit/ps_gtagmanager) — Modulo PrestaShop che inserisce Google Tag Manager con Consent Mode v2 e invia al dataLayer gli eventi e-commerce di GA4, dalla visualizzazione di un elenco fino all'acquisto
+- [ps_giftcard](https://github.com/dotmdotit/ps_giftcard) — Modulo PrestaShop per vendere gift card. Il cliente sceglie un modello grafico e l'importo, scrive una dedica e decide come consegnarla: via email al destinatario nel giorno scelto, in PDF da stampare oppure per posta. Ogni gift card ha un codice da usare nel carrello
 - [ps_recesso](https://github.com/dotmdotit/ps_recesso) — Modulo PrestaShop che aggiunge al negozio la funzione «Recedere dal contratto qui»: il consumatore esercita il diritto di recesso online e riceve subito una ricevuta via email. Il negozio riceve una notifica e trova le dichiarazioni nel back office.
 <!-- PRODOTTI:END -->
 
