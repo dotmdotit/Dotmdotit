@@ -2,6 +2,7 @@
 
 ## 🧩 Prodotti
 <!-- PRODOTTI:START -->
+- [ps_recesso](https://github.com/dotmdotit/ps_recesso) — Modulo PrestaShop che aggiunge al negozio la funzione «Recedere dal contratto qui»: il consumatore esercita il diritto di recesso online e riceve subito una ricevuta via email. Il negozio riceve una notifica e trova le dichiarazioni nel back office.
 <!-- PRODOTTI:END -->
 
 <!--
